@@ -11,16 +11,16 @@
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
-    "@typescript-eslint/eslint-plugin": "^8.0.0",
-    "@typescript-eslint/parser": "^8.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
     "aws-cdk": "^2.1142.0",
-    "eslint": "^10.7.0",
-    "typescript-eslint": "^8.0.0",
+    "eslint": "^10.16.0",
+    "typescript-eslint": "^8.74.0",
     "ts-node": "^10.9.0",
     "typescript": "~5.7.0"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.270.0",
+    "aws-cdk-lib": "^2.278.0",
     "constructs": "^10.0.0",
     "source-map-support": "^0.5.21"
   }
